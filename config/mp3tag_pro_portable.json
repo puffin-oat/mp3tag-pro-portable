@@ -1,0 +1,7 @@
+{
+  "package": "mp3tag-pro-portable",
+  "target": "Mp3tag",
+  "version": "v2.5.4",
+  "arch": "x86_64",
+  "salt": "8a08db"
+}
