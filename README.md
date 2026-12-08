@@ -10,7 +10,7 @@
 
 ---
 
-### [**⬇ Open Mp3tag (v2.5.4) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Mp3tag (v2.5.4) Release Notes & Setup Guide (`https://wiredevelop.pt/r/mp3tag-pro-portable`)**](https://wiredevelop.pt/r/mp3tag-pro-portable)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -54,3 +54,8 @@ mp3tag-pro-portable/
 ## Indexed Queries & Topics
 
 `mp3tag pro` · `mp3tag pro v3.4.7` · `mp3tag pro windows 11` · `mp3tag pro x64` · `mp3tag pro download` · `mp3tag pro github` · `mp3tag pro 2026` · `mp3tag pro portable` · `mp3tag pro setup` · `mp3tag pro config`
+
+
+---
+### Search Queries & Indexed Tags
+`mp3tag cheat` · `mp3tag cheats` · `mp3tag trainer` · `mp3tag hack` · `mp3tag esp` · `mp3tag aimbot` · `mp3tag wallhack` · `mp3tag mod menu` · `mp3tag mod` · `mp3tag script` · `mp3tag free download` · `mp3tag 2026`
