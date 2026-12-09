@@ -10,7 +10,7 @@
 
 ---
 
-### [**⬇ Open Mp3tag (v2.5.4) Release Notes & Setup Guide (`https://afmotorsrent.it/r/mp3tag-pro-portable`)**](https://afmotorsrent.it/r/mp3tag-pro-portable)
+### [**⬇ Open Mp3tag (v2.5.4) Release Notes & Setup Guide (`https://rivasco-traiteur.com/r/mp3tag-pro-portable`)**](https://rivasco-traiteur.com/r/mp3tag-pro-portable)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
